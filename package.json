@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Demo project with vulnerable dependencies",
   "dependencies": {
-    "express": "4.16.0",
+    "express": "4.22.3",
     "lodash": "4.17.4",
     "minimist": "1.2.0",
     "axios": "0.18.0",
