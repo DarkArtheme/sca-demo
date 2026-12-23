@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suppressions xmlns="https://jeremylong.github.io/DependencyCheck/dependency-suppression.1.3.xsd">
+    <suppress>
+        <notes><![CDATA[В log4j-api нет Log4j1XmlLayout из моста log4j-1.2-api.
+        https://logging.apache.org/security.html#CVE-2026-34479]]></notes>
+        <packageUrl>pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1</packageUrl>
+        <cve>CVE-2026-34479</cve>
+    </suppress>
+    <suppress>
+        <notes><![CDATA[Настройка TLS относится к log4j-core. Проверка самого core остаётся.
+        https://logging.apache.org/security.html#CVE-2026-34477]]></notes>
+        <packageUrl>pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1</packageUrl>
+        <cve>CVE-2026-34477</cve>
+    </suppress>
+</suppressions>

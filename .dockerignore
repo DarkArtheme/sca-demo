@@ -1,0 +1,5 @@
+*
+!lib/
+!lib/*.jar
+!target/
+!target/sca-demo-1.0.0.jar
